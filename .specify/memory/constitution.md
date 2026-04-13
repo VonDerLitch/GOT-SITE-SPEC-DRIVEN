@@ -1,50 +1,51 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# GOT RPG Site Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Fidelidade ao Chronicle System
+O site deve seguir rigorosamente as mecânicas do sistema oficial (d6, Habilidades + Especialidades). Todas as calculadoras de teste e geradores de personagem devem respeitar os NAs (Números Alvo) e graus de sucesso oficiais.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Centralidade na Casa Nobre
+Diferente de RPGs focados apenas no indivíduo, este projeto trata a "Casa" como um personagem vivo. O sistema de gestão de recursos (Poder, Fortuna, Terras, etc.) deve ser intuitivo e permitir o acompanhamento da evolução da linhagem.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Dualidade: Intriga e Combate
+O site deve oferecer suporte equivalente para conflitos físicos e sociais. O rastreador de "Compostura" e "Dano" deve ser acessível e visualmente claro para facilitar o jogo dinâmico.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Estética "Westeros" Premium
+A interface deve evocar o clima de Porto Real ou Winterfell: uso de tons sóbrios, texturas de pergaminho/metal, tipografia elegante (serifada) e micro-interações que passem uma sensação de peso e importância.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Simplicidade e Agilidade para o Jogador
+O objetivo principal é reduzir o tempo de consulta ao PDF de 300 páginas. Regras complexas devem ser traduzidas em ajudas de jogo automáticas, como resumos de benefícios e cálculos de penalidade de armadura.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Estrutura do Projeto
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### 1. Gestão de Personagem
+- Ficha digital editável.
+- Cálculo automático de Defesa, Saúde e Compostura.
+- Inventário com pesos e penalidades automáticas.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### 2. Painel da Casa
+- Controle de Investimentos e Gastos.
+- Registro de Eventos Históricos da Casa.
+- Gestão de Unidades Militares para Combate em Massa.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### 3. Ferramentas de Jogo
+- Rolador de dados d6 inteligente (com suporte a Especialidades).
+- Referência rápida de condições e ferimentos.
+- Gerador de NPCs aleatórios seguindo os arquétipos do sistema.
 
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+## Workflow de Desenvolvimento
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+### Stack Tecnológica
+- **Frontend**: HTML5 Semântico, Vanilla CSS (com foco em design premium/glassmorphism), JavaScript (ES6+).
+- **Dados**: Persistência local (LocalStorage) ou integração com banco de dados para sincronização em tempo real (fase futura).
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+### Qualidade e SEO
+- Design responsivo (mobile-first para uso na mesa de jogo).
+- SEO técnico focado em acessibilidade e performance.
+- Headings hierárquicos para facilitar navegação por leitores de tela.
+
+## Governança
+Este documento serve como a "Lei do Trono" para o desenvolvimento. Mudanças nas mecânicas base devem ser validadas contra o PDF oficial nas pastas de memória. O foco é sempre a UTILIDADE para o mestre e jogadores.
+
+**Version**: 1.0.0 | **Ratified**: 2026-04-13 | **Last Amended**: 2026-04-13
